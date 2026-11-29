@@ -40,8 +40,10 @@
       --page-bg: #fafbfd;
       --page-glow-primary: rgba(72, 88, 116, 0.045);
       --page-glow-secondary: rgba(124, 58, 237, 0.04);
-      --art-font-stack: 'LXGW WenKai GB', 'Songti SC', 'STKaiti', 'KaiTi', serif;
-      --reading-font-stack: 'LXGW WenKai GB', 'Songti SC', 'STKaiti', 'KaiTi', serif;
+      --font-ui: 'LXGW WenKai GB', 'STKaiti', 'KaiTi', 'Songti SC', serif;
+      --font-body: var(--font-ui);
+      --font-heading: var(--font-ui);
+      --font-reading: var(--font-body);
     }
 
     :root[data-theme="dark"] {
@@ -52,7 +54,7 @@
 
     body {
       background: var(--page-bg);
-      font-family: var(--reading-font-stack);
+      font-family: var(--font-reading);
       color: #2c1c42;
       overflow-x: hidden;
       padding-bottom: env(safe-area-inset-bottom, 20px);
@@ -104,7 +106,7 @@
     }
 
     .header h1 {
-      font-family: var(--art-font-stack);
+      font-family: var(--font-heading);
       font-size: 25px;
       font-weight: 500;
       background: linear-gradient(135deg, #7c3aed, #c084fc);
@@ -234,7 +236,7 @@
       background: #fefcff;
       border: 1px solid #e6ddf7;
       border-radius: 20px;
-      font-family: var(--reading-font-stack);
+      font-family: var(--font-reading);
       font-size: 14px;
       padding: 14px 16px;
       color: #2c1c42;
@@ -292,7 +294,7 @@
       border: none;
       border-radius: 60px;
       padding: 16px 0;
-      font-family: var(--art-font-stack);
+      font-family: var(--font-heading);
       font-size: 20px;
       letter-spacing: 1px;
       color: white;
@@ -375,7 +377,7 @@
       max-width: 420px;
       width: 100%;
       box-shadow: 0 25px 40px rgba(0, 0, 0, 0.1);
-      font-family: var(--reading-font-stack);
+      font-family: var(--font-reading);
     }
 
     /* html2canvas 在中英混排 + letter-spacing 时容易出现相邻字符粘连/重叠，
@@ -401,7 +403,7 @@
 
     /* 截图卡片标题使用实色，避免渐变导致 html2canvas 渲染透明 */
     .oc-title {
-      font-family: var(--art-font-stack);
+      font-family: var(--font-heading);
       font-size: 22px;
       font-weight: 400;
       color: #5b21b6;
